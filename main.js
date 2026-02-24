@@ -68,7 +68,7 @@ const displayErrorScreen = () =>{
 }
 
 // displays the current and the top three scores. If no scores are avaialable yet 
-// a "-" is displayed in palce of it. A button to clear the scoreboard is added.
+// a "-" is displayed in place of it. A button to clear the scoreboard is also added.
 const displayReactionTime = (userTime) =>{
     clickable.style.backgroundColor = "#0C234B"
     const topScores = calculateTop3();
@@ -115,7 +115,7 @@ const displayReactionTime = (userTime) =>{
     resultscreenActive = true;
 }
 
-// waits for first click, if the username inputted is valid it deactivates the 
+// waits for first click, if the username given is valid it deactivates the 
 // main menu screen and calls start game. If an invalid username is given , it 
 // displays an alert and ends.
 startButton.addEventListener("click",()=>{
